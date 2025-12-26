@@ -24,10 +24,12 @@ function getFetch(){
          // check if media type is image or video
          if( data.media_type === 'image'){
             document.querySelector('img').src = data.hdurl
+            console.log(data.hdurl)
          }else if(data.media_type === 'video'){
             document.querySelector('iframe').src = data.url
          }
          
+         document.querySelector('img').src = data.hdurl
          document.getElementById("title").innerHTML = data.title
          document.getElementById("explanation").innerHTML = data.explanation
          document.getElementById("date").innerHTML = data.date
